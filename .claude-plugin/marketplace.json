@@ -1,0 +1,23 @@
+{
+  "name": "blockdevelop",
+  "owner": {
+    "name": "塊開發",
+    "url": "https://github.com/blockdevelopAN"
+  },
+  "description": "塊開發的 agent skills，可以當成 Claude Code plugin 安裝。",
+  "plugins": [
+    {
+      "name": "blockdevelop-skills",
+      "source": "./",
+      "version": "1.0.0",
+      "description": "塊開發的 agent skills：學習和日常工作用。",
+      "category": "productivity",
+      "keywords": [
+        "skills",
+        "productivity",
+        "learning",
+        "active-recall"
+      ]
+    }
+  ]
+}

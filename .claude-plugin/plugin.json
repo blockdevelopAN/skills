@@ -1,0 +1,20 @@
+{
+  "name": "blockdevelop-skills",
+  "version": "1.0.0",
+  "description": "塊開發的 agent skills：學習和日常工作用。",
+  "author": {
+    "name": "塊開發",
+    "url": "https://github.com/blockdevelopAN"
+  },
+  "repository": "https://github.com/blockdevelopAN/skills",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "productivity",
+    "learning",
+    "active-recall"
+  ],
+  "skills": [
+    "./skills/productivity/active-recall-coach"
+  ]
+}
